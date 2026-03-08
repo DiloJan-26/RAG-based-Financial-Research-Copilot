@@ -1,3 +1,8 @@
 1.learnguide.txt
 2.LearningResources.ipynb
 4.Techstacks_and_Architectures.ipynb
+5.Scopefixing.ipynb
+6.DocResources.ipynb
+
+# Ignore all reference documentation files
+0.RefDocs/
